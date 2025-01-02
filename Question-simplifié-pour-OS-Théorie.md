@@ -24,8 +24,12 @@ Processus qui c'est achevé mais qui reste dans la table des processus avec son 
 Seul moyen de l'enlevé : Tuer son père (SIGKILL)
 
 ### **4. Expliquer les buffers cache et donner les 5 cas pour leurs allocations**
-- Buffer cache : Espace mémoire géré par le système pour contenir les blocs de données qui sont entrain d'être lu ou traiter
-- 
+Buffer cache : Espace mémoire géré par le système pour contenir les blocs de données qui sont entrain d'être lu ou traiter.
+
+Un Buffer à 2 partie : 
+- Un tableau avec des blocs de données 
+- Un Buffer Head qui identifie les buffer 
+
 
 
 
